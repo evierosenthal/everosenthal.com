@@ -16,7 +16,8 @@ python3 -m http.server 8000
 | --- | --- |
 | `index.html` | The whole page: hero, Neon Nebula, things I like, photos, footer |
 | `styles.css` | The confetti design system (and the dark tokens borrowed from the game) |
-| `main.js` | The photo lightbox — the only JavaScript on the page |
+| `main.js` | The photo lightbox |
+| `birthday.js` | The "Happy Birthday" celebration that covers the page every July 21st (the visitor's local date) until it is clicked. Add `?birthday` to the URL to see it on any other day |
 | `photos/` | Generated 1600px photos, plus 640px thumbnails in `photos/thumb/` |
 | `img/neon-nebula.png` | Generated 900px screenshot of the game's title screen |
 
